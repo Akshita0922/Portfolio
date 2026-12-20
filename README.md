@@ -1,69 +1,29 @@
 # Akshita Gupta — Portfolio
 
-Welcome to my personal portfolio!  
-This repository serves as a **source-of-truth** for my professional profile, with a link to my live portfolio created in **Gamma**.
+Static, SEO- and ATS-friendly portfolio built with Next.js (static export), Tailwind CSS and shadcn-style components.
 
----
+## Edit content
+Everything lives in `src/portfolio.ts` (name, contact, experience, projects, skills). Replace `public/akshita-gupta-resume.pdf` to update the downloadable resume.
+To show a photo, add a square image to `public/` and set `site.photo` (for example `"/akshita-gupta.jpg"`).
 
-## 🌐 Live Portfolio
+## Run
+```
+npm install
+npm run dev      # http://localhost:3000
+npm run build    # static site in ./out
+```
 
-[View my portfolio website](https://akshita-gupta-eijaw46.gamma.site)  
+## Deploy to GitHub Pages
+1. Push to `main`. In the repo: Settings → Pages → Source: **GitHub Actions**.
+2. The workflow `.github/workflows/pages.yml` builds and publishes to `https://akshita0922.github.io/Portfolio/`.
+3. Custom domain (recommended for SEO): add the repository variable `SITE_URL` (for example `https://akshitagupta.dev`) and the base path is dropped automatically. Then set the domain in Settings → Pages.
+4. Contact form: create a free Formspree (or Web3Forms) form and add its URL as the repository variable `FORM_ENDPOINT`. Without it the form opens the visitor's mail app.
 
----
+## After going live
+- Add the site in Google Search Console and submit `sitemap.xml`.
+- Put the site URL on LinkedIn (Contact info → Website) and in the GitHub profile.
+- Update the profile README/bio on GitHub to link here.
 
-## 👩‍💻 About Me
-
-- **Name**: Akshita Gupta  
-- **Role**: Software Engineer (Java Full Stack)  
-- **Tech Stack**:
-  - Backend: Java, Vert.x, REST APIs  
-  - Frontend: Vue.js  
-  - Database: PostgreSQL  
-  - Testing: JMeter  
-- **Soft Skills**: Problem-solving, code quality, team collaboration  
-
----
-
-## 💼 Professional Experience
-
-- **Finoli Technologies** — Software Engineer  
-  November 2022 – Present | Bengaluru, India  
-- **Aashman Foundation** — Graphic Design Intern  
-  May 2022 – October 2022 | Remote  
-- **Revature India** — Java Full Stack Developer  
-  January 2022 – May 2022 | Chennai  
-
----
-
-## 🎓 Education
-
-- **MCA** — Madan Mohan Malaviya University of Technology (2019–2022)  
-- **BCA** — Deen Dayal Upadhyaya Gorakhpur University (2015–2018)  
-
----
-
-## 📜 Certifications
-
-- AI of India  
-- Android Application Development  
-
----
-
-## 🔗 Connect with Me
-
-- **LinkedIn**: [My LinkedIn Profile](YOUR_LINKEDIN_URL)  
-- **Email**: [youremail@example.com](mailto:youremail@example.com)  
-- **Phone**: +91-XXXXXXXXXX  
-
----
-
-## 📌 Why This Repo?
-
-Since Gamma doesn’t support exporting full HTML for full websites, this repo acts as a documentation hub —  
-- Anyone can visit this repo to understand my profile  
-- It links directly to my live Gamma site  
-- It can include any future exported artefacts (like PDF / PPT) from Gamma
-
----
-
-Thanks for stopping by, and feel free to reach out if you want to discuss projects or collaborate!  
+## Docs
+- [Development guide](docs/DEVELOPMENT.md)
+- [Go-live checklist](docs/GO-LIVE-CHECKLIST.md)
